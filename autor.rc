@@ -1,0 +1,24 @@
+MAINICON ICON "albert.ico"
+1 VERSIONINFO
+FILEVERSION     1,14,2,0
+PRODUCTVERSION  1,14,2,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904E4"
+    BEGIN
+      VALUE "CompanyName", "Vojtech Svacina"
+      VALUE "FileDescription", "ComplexCalc"
+      VALUE "FileVersion", "1.69"
+      VALUE "InternalName", "complexcalc"
+      VALUE "LegalCopyright", "(c) 2026 Vojtech Svacina"
+      VALUE "OriginalFilename", "C_Ukol_VII.exe"
+      VALUE "ProductName", "ComplexCalc"
+      VALUE "ProductVersion", "1.14.2"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1252
+  END
+END

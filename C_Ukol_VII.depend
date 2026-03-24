@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1774315119 source:c:\users\vojte\documents\c_ukol_vii\main.c
+	<stdio.h>
+	"complexmath.h"
+
+1774307282 c:\users\vojte\documents\c_ukol_vii\complexmath.h
+
+1774308197 source:c:\users\vojte\documents\c_ukol_vii\complexmath.c
+	"complexmath.h"
+
+1774307180 c:\users\vojte\documents\c_ukol_vii\complexmath.c
+
+1774313158 source:c:\users\vojte\documents\c_ukol_vii\autor.rc
+
